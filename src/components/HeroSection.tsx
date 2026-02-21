@@ -9,6 +9,11 @@ import type { Movie } from "@/data/movies";
 export default function HeroSection({ movie }: { movie: Movie }) {
   return (
     <div className={`relative h-[70vh] min-h-[500px] bg-gradient-to-br ${movie.gradient}`}>
+      <img
+        src={movie.backdrop}
+        alt={movie.title}
+        className="absolute inset-0 w-full h-full object-cover"
+      />
       <div className="absolute inset-0 bg-gradient-to-t from-[#141414] via-[#141414]/40 to-transparent" />
       <div className="absolute inset-0 bg-gradient-to-r from-[#141414]/90 to-transparent" />
       <div className="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-end pb-16">

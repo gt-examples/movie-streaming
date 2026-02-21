@@ -13,11 +13,12 @@ export default function MovieCard({ movie }: { movie: Movie }) {
         <div
           className={`aspect-[2/3] rounded-lg bg-gradient-to-br ${movie.gradient} relative overflow-hidden transition-transform group-hover:scale-105`}
         >
-          <div className="absolute inset-0 flex items-center justify-center">
-            <span className="text-white/80 font-bold text-lg text-center px-4 leading-tight">
-              {movie.title}
-            </span>
-          </div>
+          <img
+            src={movie.poster}
+            alt={movie.title}
+            className="absolute inset-0 w-full h-full object-cover"
+            loading="lazy"
+          />
           <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-3">
             <T>
               <div className="flex items-center gap-2 text-xs text-neutral-300">

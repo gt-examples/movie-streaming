@@ -10,6 +10,8 @@ export interface Movie {
   releaseDate: string;
   cast: string[];
   gradient: string;
+  poster: string;
+  backdrop: string;
   similarIds: string[];
   seasons?: number;
 }
@@ -40,6 +42,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-03-15",
     cast: ["Elena Vasquez", "James Chen", "Amara Obi", "Luca Petrov"],
     gradient: "from-red-900 to-orange-800",
+    poster: "/posters/1.jpg",
+    backdrop: "/backdrops/1.jpg",
     similarIds: ["3", "7", "12"],
     seasons: 1,
   },
@@ -55,6 +59,8 @@ export const movies: Movie[] = [
     releaseDate: "2023-11-08",
     cast: ["Marcus Webb", "Sofia Reyes", "Tom Brighton"],
     gradient: "from-yellow-800 to-amber-900",
+    poster: "/posters/2.jpg",
+    backdrop: "/backdrops/2.jpg",
     similarIds: ["5", "9", "15"],
   },
   {
@@ -69,6 +75,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-06-21",
     cast: ["Diana Frost", "Kenji Tanaka", "Rachel Kim", "Omar Hassan"],
     gradient: "from-purple-900 to-indigo-900",
+    poster: "/posters/3.jpg",
+    backdrop: "/backdrops/3.jpg",
     similarIds: ["1", "7", "18"],
     seasons: 2,
   },
@@ -84,6 +92,8 @@ export const movies: Movie[] = [
     releaseDate: "2023-02-14",
     cast: ["Lily Park", "Sebastian Moore", "Helena Cruz"],
     gradient: "from-green-900 to-emerald-800",
+    poster: "/posters/4.jpg",
+    backdrop: "/backdrops/4.jpg",
     similarIds: ["10", "14", "16"],
   },
   {
@@ -98,6 +108,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-08-02",
     cast: ["Nina Alvarez", "David Park", "Aisha Johnson", "Max Brenner"],
     gradient: "from-slate-800 to-zinc-700",
+    poster: "/posters/5.jpg",
+    backdrop: "/backdrops/5.jpg",
     similarIds: ["2", "9", "14"],
   },
   {
@@ -112,6 +124,8 @@ export const movies: Movie[] = [
     releaseDate: "2023-09-29",
     cast: ["Catherine Shaw", "Robert Nkemba", "Victor Lin"],
     gradient: "from-gray-800 to-stone-900",
+    poster: "/posters/6.jpg",
+    backdrop: "/backdrops/6.jpg",
     similarIds: ["11", "13", "17"],
   },
   {
@@ -126,6 +140,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-12-20",
     cast: ["Zara Mitchell", "Takeshi Ono", "Priya Sharma", "Felix Engström"],
     gradient: "from-blue-900 to-cyan-800",
+    poster: "/posters/7.jpg",
+    backdrop: "/backdrops/7.jpg",
     similarIds: ["1", "3", "12"],
     seasons: 3,
   },
@@ -141,6 +157,8 @@ export const movies: Movie[] = [
     releaseDate: "2023-04-17",
     cast: ["Narrator: Yasmin Khalil"],
     gradient: "from-amber-900 to-yellow-900",
+    poster: "/posters/8.jpg",
+    backdrop: "/backdrops/8.jpg",
     similarIds: ["13", "17", "20"],
   },
   {
@@ -155,6 +173,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-05-10",
     cast: ["Marie Dubois", "Raj Patel", "Greta Olsen", "Carlos Mendes"],
     gradient: "from-pink-800 to-rose-900",
+    poster: "/posters/9.jpg",
+    backdrop: "/backdrops/9.jpg",
     similarIds: ["2", "5", "15"],
   },
   {
@@ -169,6 +189,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-07-04",
     cast: ["Voice: Mia Tanaka", "Voice: Leo Ruiz", "Voice: Anya Petrov"],
     gradient: "from-violet-900 to-fuchsia-800",
+    poster: "/posters/10.jpg",
+    backdrop: "/backdrops/10.jpg",
     similarIds: ["4", "16", "19"],
     seasons: 2,
   },
@@ -184,6 +206,8 @@ export const movies: Movie[] = [
     releaseDate: "2023-10-13",
     cast: ["Hannah Leigh", "Derek Okafor", "Mia Chen"],
     gradient: "from-neutral-800 to-zinc-900",
+    poster: "/posters/11.jpg",
+    backdrop: "/backdrops/11.jpg",
     similarIds: ["6", "13", "17"],
   },
   {
@@ -198,6 +222,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-01-26",
     cast: ["Alex Rivera", "Yuki Sato", "Nadiya Volkov", "Samuel Osei"],
     gradient: "from-sky-900 to-blue-950",
+    poster: "/posters/12.jpg",
+    backdrop: "/backdrops/12.jpg",
     similarIds: ["1", "3", "7"],
   },
   {
@@ -212,6 +238,8 @@ export const movies: Movie[] = [
     releaseDate: "2023-07-07",
     cast: ["Olivia Hawthorne", "Andre Baptiste", "Eva Lindström"],
     gradient: "from-teal-900 to-emerald-950",
+    poster: "/posters/13.jpg",
+    backdrop: "/backdrops/13.jpg",
     similarIds: ["6", "11", "17"],
   },
   {
@@ -226,6 +254,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-02-09",
     cast: ["Isabel Ferreira", "Thomas Hartley", "Rosa Mendes"],
     gradient: "from-orange-800 to-red-900",
+    poster: "/posters/14.jpg",
+    backdrop: "/backdrops/14.jpg",
     similarIds: ["4", "5", "16"],
   },
   {
@@ -240,6 +270,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-04-19",
     cast: ["Ben Cooper", "Lucia Santos", "Frank Zhao"],
     gradient: "from-lime-900 to-green-950",
+    poster: "/posters/15.jpg",
+    backdrop: "/backdrops/15.jpg",
     similarIds: ["2", "5", "9"],
   },
   {
@@ -254,6 +286,8 @@ export const movies: Movie[] = [
     releaseDate: "2023-12-01",
     cast: ["Jordan Blake", "Mei Lin", "Vincent Moreau"],
     gradient: "from-indigo-800 to-violet-900",
+    poster: "/posters/16.jpg",
+    backdrop: "/backdrops/16.jpg",
     similarIds: ["4", "14", "10"],
   },
   {
@@ -268,6 +302,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-10-11",
     cast: ["Richard Kane", "Sarah Adeyemi", "Paul Novak"],
     gradient: "from-stone-800 to-neutral-900",
+    poster: "/posters/17.jpg",
+    backdrop: "/backdrops/17.jpg",
     similarIds: ["6", "11", "13"],
   },
   {
@@ -282,6 +318,8 @@ export const movies: Movie[] = [
     releaseDate: "2023-08-25",
     cast: ["Dr. Iris Wen", "Miles Crawford", "Hana Yoshida"],
     gradient: "from-cyan-900 to-teal-800",
+    poster: "/posters/18.jpg",
+    backdrop: "/backdrops/18.jpg",
     similarIds: ["1", "3", "12"],
   },
   {
@@ -296,6 +334,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-11-15",
     cast: ["Freya Aldric", "Kael Storm", "Elder Wynne", "Darius Flint"],
     gradient: "from-red-800 to-amber-900",
+    poster: "/posters/19.jpg",
+    backdrop: "/backdrops/19.jpg",
     similarIds: ["7", "10", "16"],
     seasons: 4,
   },
@@ -311,6 +351,8 @@ export const movies: Movie[] = [
     releaseDate: "2024-04-22",
     cast: ["Narrator: David Attenborough"],
     gradient: "from-emerald-800 to-green-900",
+    poster: "/posters/20.jpg",
+    backdrop: "/backdrops/20.jpg",
     similarIds: ["8", "13", "17"],
   },
 ];
