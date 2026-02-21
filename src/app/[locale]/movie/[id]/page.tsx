@@ -21,26 +21,19 @@ export default async function MovieDetailPage({
 
   return (
     <div>
-      {/* Hero / Trailer Placeholder */}
-      <div className={`relative h-[60vh] min-h-[400px] bg-gradient-to-br ${movie.gradient}`}>
-        <img
-          src={movie.backdrop}
-          alt={movie.title}
-          className="absolute inset-0 w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#141414] via-[#141414]/50 to-transparent" />
-        <div className="absolute inset-0 flex items-center justify-center">
-          <button className="w-20 h-20 rounded-full bg-white/20 backdrop-blur flex items-center justify-center hover:bg-white/30 transition-colors">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="white">
-              <path d="M8 5v14l11-7z" />
-            </svg>
-          </button>
+      {/* Video Player */}
+      <div className={`relative bg-gradient-to-br ${movie.gradient}`}>
+        <div className="relative w-full" style={{ paddingBottom: "56.25%" }}>
+          <iframe
+            src={movie.videoUrl}
+            className="absolute inset-0 w-full h-full"
+            allowFullScreen
+            allow="autoplay; fullscreen"
+            frameBorder="0"
+            title={movie.title}
+          />
         </div>
-        <T>
-          <div className="absolute bottom-4 left-1/2 -translate-x-1/2 text-neutral-400 text-sm">
-            Trailer Placeholder
-          </div>
-        </T>
+        <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-[#141414] to-transparent pointer-events-none" />
       </div>
 
       {/* Content */}

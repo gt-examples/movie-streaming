@@ -2,12 +2,14 @@
 
 import Link from "next/link";
 import { T } from "gt-next";
+import { useGT } from "gt-next/client";
 import GitHubIcon from "./GitHubIcon";
 import LocaleSelector from "./LocaleSelector";
 import { useState } from "react";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const gt = useGT();
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-[#141414]/95 backdrop-blur border-b border-neutral-800">
@@ -46,7 +48,7 @@ export default function Navbar() {
             <button
               className="md:hidden text-neutral-300 hover:text-white"
               onClick={() => setMenuOpen(!menuOpen)}
-              aria-label="Menu"
+              aria-label={gt("Menu")}
             >
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 {menuOpen ? (

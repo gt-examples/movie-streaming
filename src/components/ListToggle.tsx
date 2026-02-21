@@ -1,10 +1,12 @@
 "use client";
 
+import { useGT } from "gt-next/client";
 import { useMyList } from "@/hooks/useMyList";
 
 export default function ListToggle({ movieId }: { movieId: string }) {
   const { isInList, toggle } = useMyList();
   const inList = isInList(movieId);
+  const gt = useGT();
 
   return (
     <button
@@ -18,7 +20,7 @@ export default function ListToggle({ movieId }: { movieId: string }) {
           ? "bg-[#E50914] text-white"
           : "bg-black/60 text-neutral-300 hover:text-white"
       }`}
-      aria-label={inList ? "Remove from list" : "Add to list"}
+      aria-label={inList ? gt("Remove from list") : gt("Add to list")}
     >
       <svg width="16" height="16" viewBox="0 0 24 24" fill={inList ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2">
         {inList ? (

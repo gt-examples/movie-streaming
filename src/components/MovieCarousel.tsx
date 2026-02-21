@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import { useGT } from "gt-next/client";
 import MovieCard from "./MovieCard";
 import type { Movie } from "@/data/movies";
 
@@ -12,6 +13,7 @@ export default function MovieCarousel({
   movies: Movie[];
 }) {
   const scrollRef = useRef<HTMLDivElement>(null);
+  const gt = useGT();
 
   const scroll = (dir: "left" | "right") => {
     if (!scrollRef.current) return;
@@ -30,7 +32,7 @@ export default function MovieCarousel({
         <button
           onClick={() => scroll("left")}
           className="absolute left-0 top-0 bottom-8 z-10 w-10 bg-gradient-to-r from-[#141414] to-transparent opacity-0 group-hover/carousel:opacity-100 transition-opacity flex items-center justify-center text-white"
-          aria-label="Scroll left"
+          aria-label={gt("Scroll left")}
         >
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <path d="M15 18l-6-6 6-6" />
@@ -50,7 +52,7 @@ export default function MovieCarousel({
         <button
           onClick={() => scroll("right")}
           className="absolute right-0 top-0 bottom-8 z-10 w-10 bg-gradient-to-l from-[#141414] to-transparent opacity-0 group-hover/carousel:opacity-100 transition-opacity flex items-center justify-center text-white"
-          aria-label="Scroll right"
+          aria-label={gt("Scroll right")}
         >
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <path d="M9 18l6-6-6-6" />

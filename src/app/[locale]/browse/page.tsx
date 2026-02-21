@@ -2,6 +2,7 @@
 
 import { useState, useMemo } from "react";
 import { T, Num, Plural } from "gt-next";
+import { useGT } from "gt-next/client";
 import MovieGrid from "@/components/MovieGrid";
 import { movies, genres } from "@/data/movies";
 
@@ -13,6 +14,7 @@ export default function BrowsePage() {
   const [selectedYear, setSelectedYear] = useState("All");
   const [selectedRating, setSelectedRating] = useState("All");
   const [sortBy, setSortBy] = useState<"rating" | "year" | "title">("rating");
+  const gt = useGT();
 
   const filtered = useMemo(() => {
     let result = [...movies];
@@ -51,7 +53,7 @@ export default function BrowsePage() {
             onChange={(e) => setSelectedGenre(e.target.value)}
             className="bg-[#1f1f1f] text-white border border-neutral-700 rounded px-3 py-2 text-sm focus:border-[#E50914] focus:outline-none"
           >
-            <option value="All">All Genres</option>
+            <option value="All">{gt("All Genres")}</option>
             {genres.map((g) => (
               <option key={g} value={g}>{g}</option>
             ))}
@@ -66,7 +68,7 @@ export default function BrowsePage() {
             onChange={(e) => setSelectedYear(e.target.value)}
             className="bg-[#1f1f1f] text-white border border-neutral-700 rounded px-3 py-2 text-sm focus:border-[#E50914] focus:outline-none"
           >
-            <option value="All">All Years</option>
+            <option value="All">{gt("All Years")}</option>
             {years.map((y) => (
               <option key={y} value={y}>{y}</option>
             ))}
