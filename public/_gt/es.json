@@ -1,5 +1,6 @@
 {
-  "03d9b92b765b1d3c": "Una interfaz de streaming de películas tipo Netflix que demuestra la internacionalización con General Translation. Explora películas, busca por género y gestiona tu lista en distintos idiomas.",
+  "03d9b92b765b1d3c": "Una interfaz de streaming de películas al estilo Netflix que muestra la internacionalización con General Translation. Explora películas, busca por género y gestiona tu lista en varios idiomas.",
+  "062a8c8bf68039ab": "Fantasía",
   "078a0fde7fb86b39": {
     "d": {
       "b": {
@@ -57,6 +58,7 @@
     "i": 1,
     "t": "Plural"
   },
+  "096e1dd6d121ac4c": "Comedia",
   "0f442932c6435aad": {
     "c": {
       "i": 2,
@@ -66,6 +68,7 @@
     "i": 1,
     "t": "p"
   },
+  "2534b92469226b3b": "Terror",
   "25c37236b29d9d34": {
     "c": {
       "c": "No se encontraron resultados. Intenta con otro término de búsqueda.",
@@ -75,6 +78,7 @@
     "i": 1,
     "t": "div"
   },
+  "2652d9b929418b11": "Todos los géneros",
   "28be0694fc4431e8": [
     {
       "c": "Sinopsis",
@@ -91,6 +95,7 @@
       "t": "p"
     }
   ],
+  "2a7216b1e497c21d": "Menú",
   "2c32ad8bd0525b96": {
     "c": [
       {
@@ -130,6 +135,7 @@
     "i": 1,
     "t": "div"
   },
+  "322fa6acfd0b34dd": "Documental",
   "32f450a90ad1fcc2": {
     "c": {
       "d": {
@@ -237,13 +243,15 @@
     "t": "div"
   },
   "35b78aaa2f931db8": "Nuevos lanzamientos",
+  "3c608408f54d92d5": "Todas las calificaciones",
   "419a1ceb9a56f488": "En Mi Lista",
+  "4c2fb139351a9db3": "Desplazar hacia la izquierda",
   "4d0fc72112870d41": {
     "c": "Ordenar por",
     "i": 1,
     "t": "label"
   },
-  "4d3046e69202d1ce": "Mejor valorado",
+  "4d3046e69202d1ce": "Mejor valorados",
   "51964d6d3ed9446b": {
     "c": [
       {
@@ -266,11 +274,13 @@
     "i": 1,
     "t": "Link"
   },
+  "5cdf03652d35d964": "Desplazar hacia la derecha",
   "61a8fbb6d83ac295": {
     "c": "Género",
     "i": 1,
     "t": "label"
   },
+  "634e669508702dea": "Acción",
   "63bf9ed387c6dd08": "Títulos similares",
   "64901225a719811b": [
     {
@@ -306,13 +316,9 @@
     "i": 1,
     "t": "Link"
   },
-  "78b863cb4cb719aa": {
-    "c": "Marcador de posición del tráiler",
-    "i": 1,
-    "t": "div"
-  },
+  "7757cc3c8ca23ca6": "Ciencia ficción",
   "8a0e727cab0f3b19": "Ver detalles",
-  "8a6609938bd7bb59": "Buscar películas, actores, géneros...",
+  "8a6609938bd7bb59": "Buscar películas, actores o géneros...",
   "92fdcb77cfd38afc": "Agregar a Mi Lista",
   "9e4315dd9722cd4f": {
     "c": "Explorar películas",
@@ -355,6 +361,7 @@
     "i": 1,
     "t": "Link"
   },
+  "a6b907f48b692fc6": "Todos los años",
   "a7427babd6778f33": {
     "c": [
       {
@@ -545,6 +552,9 @@
       "t": "p"
     }
   ],
+  "c582e59cf92a2341": "Romance",
+  "cfa9fda4d0795518": "Suspense",
+  "d95dd73033990d82": "Drama",
   "dbfb539469f2b600": {
     "c": [
       {
@@ -569,6 +579,8 @@
     "i": 1,
     "t": "div"
   },
+  "de711d8fc5a87520": "Animación",
+  "f43211959325e616": "Quitar de la lista",
   "f63466cdc8e5bccb": {
     "c": "Reparto",
     "i": 1,
@@ -584,7 +596,7 @@
               "k": "_gt_n_3",
               "v": "n"
             },
-            " de resultados encontrados"
+            " resultados encontrados"
           ],
           "i": 2,
           "t": "C2"
@@ -596,7 +608,7 @@
               "k": "_gt_n_3",
               "v": "n"
             },
-            " de resultados encontrados"
+            " resultados encontrados"
           ],
           "i": 2,
           "t": "C2"
@@ -608,7 +620,7 @@
               "k": "_gt_n_3",
               "v": "n"
             },
-            " de resultados encontrados"
+            " resultados encontrados"
           ],
           "i": 2,
           "t": "C2"
@@ -630,5 +642,6 @@
     },
     "i": 1,
     "t": "Plural"
-  }
+  },
+  "fcfc1b8d7b978763": "Añadir a la lista"
 }

@@ -10,6 +10,19 @@ export default function SearchPage() {
   const [query, setQuery] = useState("");
   const gt = useGT();
 
+  const genreLabels: Record<string, string> = {
+    "Action": gt("Action"),
+    "Comedy": gt("Comedy"),
+    "Drama": gt("Drama"),
+    "Horror": gt("Horror"),
+    "Sci-Fi": gt("Sci-Fi"),
+    "Thriller": gt("Thriller"),
+    "Romance": gt("Romance"),
+    "Animation": gt("Animation"),
+    "Documentary": gt("Documentary"),
+    "Fantasy": gt("Fantasy"),
+  };
+
   const results = useMemo(() => {
     if (query.trim().length === 0) return [];
     return searchMovies(query);
@@ -67,7 +80,7 @@ export default function SearchPage() {
                 <div>
                   <p className="text-white text-sm font-medium">{movie.title}</p>
                   <p className="text-neutral-500 text-xs">
-                    {movie.year} &middot; {movie.genres.join(", ")}
+                    {movie.year} &middot; {movie.genres.map(g => genreLabels[g] || g).join(", ")}
                   </p>
                 </div>
               </button>

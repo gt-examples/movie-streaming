@@ -1,4 +1,5 @@
 import { T, Var, Num, DateTime, Plural } from "gt-next";
+import { getGT } from "gt-next/server";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getMovieById, movies } from "@/data/movies";
@@ -14,6 +15,20 @@ export default async function MovieDetailPage({
   const { id } = await params;
   const movie = getMovieById(id);
   if (!movie) notFound();
+
+  const gt = await getGT();
+  const genreLabels: Record<string, string> = {
+    "Action": gt("Action"),
+    "Comedy": gt("Comedy"),
+    "Drama": gt("Drama"),
+    "Horror": gt("Horror"),
+    "Sci-Fi": gt("Sci-Fi"),
+    "Thriller": gt("Thriller"),
+    "Romance": gt("Romance"),
+    "Animation": gt("Animation"),
+    "Documentary": gt("Documentary"),
+    "Fantasy": gt("Fantasy"),
+  };
 
   const similar = movie.similarIds
     .map((sid) => movies.find((m) => m.id === sid))
@@ -74,7 +89,7 @@ export default async function MovieDetailPage({
                   href="/browse"
                   className="px-3 py-1 bg-neutral-800 text-neutral-300 text-sm rounded-full hover:bg-neutral-700 transition-colors"
                 >
-                  {genre}
+                  {genreLabels[genre] || genre}
                 </Link>
               ))}
             </div>

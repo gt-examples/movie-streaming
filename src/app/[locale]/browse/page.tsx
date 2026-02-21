@@ -16,6 +16,19 @@ export default function BrowsePage() {
   const [sortBy, setSortBy] = useState<"rating" | "year" | "title">("rating");
   const gt = useGT();
 
+  const genreLabels: Record<string, string> = {
+    "Action": gt("Action"),
+    "Comedy": gt("Comedy"),
+    "Drama": gt("Drama"),
+    "Horror": gt("Horror"),
+    "Sci-Fi": gt("Sci-Fi"),
+    "Thriller": gt("Thriller"),
+    "Romance": gt("Romance"),
+    "Animation": gt("Animation"),
+    "Documentary": gt("Documentary"),
+    "Fantasy": gt("Fantasy"),
+  };
+
   const filtered = useMemo(() => {
     let result = [...movies];
     if (selectedGenre !== "All") {
@@ -55,7 +68,7 @@ export default function BrowsePage() {
           >
             <option value="All">{gt("All Genres")}</option>
             {genres.map((g) => (
-              <option key={g} value={g}>{g}</option>
+              <option key={g} value={g}>{genreLabels[g] || g}</option>
             ))}
           </select>
         </div>
@@ -84,7 +97,7 @@ export default function BrowsePage() {
             className="bg-[#1f1f1f] text-white border border-neutral-700 rounded px-3 py-2 text-sm focus:border-[#E50914] focus:outline-none"
           >
             {ratings.map((r) => (
-              <option key={r} value={r}>{r}</option>
+              <option key={r} value={r}>{r === "All" ? gt("All Ratings") : r}</option>
             ))}
           </select>
         </div>

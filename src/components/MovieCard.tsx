@@ -2,11 +2,25 @@
 
 import Link from "next/link";
 import { T, Var, Num } from "gt-next";
+import { useGT } from "gt-next/client";
 import ContentRatingBadge from "./ContentRatingBadge";
 import ListToggle from "./ListToggle";
 import type { Movie } from "@/data/movies";
 
 export default function MovieCard({ movie }: { movie: Movie }) {
+  const gt = useGT();
+  const genreLabels: Record<string, string> = {
+    "Action": gt("Action"),
+    "Comedy": gt("Comedy"),
+    "Drama": gt("Drama"),
+    "Horror": gt("Horror"),
+    "Sci-Fi": gt("Sci-Fi"),
+    "Thriller": gt("Thriller"),
+    "Romance": gt("Romance"),
+    "Animation": gt("Animation"),
+    "Documentary": gt("Documentary"),
+    "Fantasy": gt("Fantasy"),
+  };
   return (
     <div className="group relative flex-shrink-0 w-[200px] sm:w-[220px]">
       <Link href={`/movie/${movie.id}`}>
@@ -43,7 +57,7 @@ export default function MovieCard({ movie }: { movie: Movie }) {
         <p className="text-white text-sm font-medium truncate">{movie.title}</p>
         <T>
           <p className="text-neutral-500 text-xs truncate">
-            <Var>{movie.genres.join(" / ")}</Var>
+            <Var>{movie.genres.map(g => genreLabels[g] || g).join(" / ")}</Var>
           </p>
         </T>
       </div>
